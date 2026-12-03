@@ -4,9 +4,9 @@
   {
    "name": "Toko STB",
    "package": "id.ridhonet.tokostb",
-   "versionName": "3.57",
-   "versionCode": 79,
-   "apk": "TokoSTB-3.57.apk",
+   "versionName": "3.58",
+   "versionCode": 80,
+   "apk": "TokoSTB-3.58.apk",
    "icon": "icon-tokostb.png",
    "description": "Toko aplikasi & update untuk box STB",
    "size": "0,25 MB"
@@ -150,6 +150,16 @@
    "icon": "icon-powermenu1-1-4-selfinstall.png",
    "description": "power",
    "size": "0,17 MB"
+  },
+  {
+   "name": "RBTV+",
+   "package": "com.rblive.tv",
+   "versionName": "3.0.330 ChoyoApps",
+   "versionCode": 30330,
+   "apk": "rbtv.apk",
+   "icon": "icon-rbtv.png",
+   "description": "live sport",
+   "size": "20,9 MB"
   }
  ]
 }
