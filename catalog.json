@@ -1,6 +1,5 @@
 {
- "updated": "2026-11-28",
- "pay_url": "https://tokostb-pay.zulhamdani2510.workers.dev",
+ "updated": "2026-12-03",
  "apps": [
   {
    "name": "Toko STB",
@@ -45,12 +44,12 @@
   {
    "name": "Dopamine TV",
    "package": "com.dopaminetv",
-   "versionName": "1.0.8",
-   "versionCode": 12,
+   "versionName": "1.0.9",
+   "versionCode": 13,
    "apk": "dopaminetv.apk",
    "icon": "icon-dopaminetv.png",
    "description": "TV & film",
-   "size": "9,0 MB"
+   "size": "9,2 MB"
   },
   {
    "name": "SmartTube",
