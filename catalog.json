@@ -1,12 +1,15 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
+ 
+"pay_url": "https://tokostb-pay.zulhamdani2510.workers.dev",
+
  "apps": [
   {
    "name": "Toko STB",
    "package": "id.ridhonet.tokostb",
-   "versionName": "3.59",
-   "versionCode": 81,
-   "apk": "TokoSTB-3.59.apk",
+   "versionName": "3.60",
+   "versionCode": 82,
+   "apk": "TokoSTB-3.60.apk",
    "icon": "icon-tokostb.png",
    "description": "Toko aplikasi & update untuk box STB",
    "size": "0,25 MB"
