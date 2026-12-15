@@ -1,8 +1,5 @@
 {
- "updated": "2026-12-06",
- 
-"pay_url": "https://tokostb-pay.zulhamdani2510.workers.dev",
-
+ "updated": "2026-12-15",
  "apps": [
   {
    "name": "Toko STB",
@@ -13,16 +10,6 @@
    "icon": "icon-tokostb.png",
    "description": "Toko aplikasi & update untuk box STB",
    "size": "0,25 MB"
-  },
-  {
-   "name": "Bit TV",
-   "package": "com.live_streaming_tv.online_tv",
-   "versionName": "2.1.8-alpha",
-   "versionCode": 62,
-   "apk": "bittv.apk",
-   "icon": "icon-bittv.png",
-   "description": "TV online & sepak bola",
-   "size": "18,2 MB"
   },
   {
    "name": "GVision Lite",
